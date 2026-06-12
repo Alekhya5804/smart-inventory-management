@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quantity_Cannot_Be_Negative</fullName>
+    <active>true</active>
+    <description>Prevents negative quantity values on products.</description>
+    <errorConditionFormula>Quantity_Available__c &lt; 0</errorConditionFormula>
+    <errorDisplayField>Quantity_Available__c</errorDisplayField>
+    <errorMessage>Quantity Available cannot be negative.</errorMessage>
+</ValidationRule>
